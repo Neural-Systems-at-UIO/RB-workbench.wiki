@@ -5,3 +5,5 @@ The mount path must be set to  `/app/persistent_storage` finally you need to ini
 ```bash 
 echo "[]" > file.json
 ```
+
+while in the persistent_storage directory
