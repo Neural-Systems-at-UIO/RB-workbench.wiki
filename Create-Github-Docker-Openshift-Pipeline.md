@@ -1,4 +1,5 @@
 # Create a docker image github openshift pipeline
+**If you get confused as to why your environment variables are not being read by your react app its because they need to be set when you run npm run build (which happens in the docker file). set these in a .env.production file as react will look for that during npm run build. The variables you actually set in the deployment config are only for the backend.
 
 ## Image Stream
 
