@@ -1,6 +1,9 @@
 # Create a docker image github openshift pipeline
 
 ## Image Stream
+
+**you need to set your environment variables when creating the imagestream, im pretty sure there is no way to set them afterwards through the web UI**
+
 On openshift create a new image stream based on an existing docker image from harbor. it doesnt really matter which image you choose as its not the one that will be tracked. When you create the image you will then be told that OKD is monitoring a particular image stream url (it will match the name of your project and the name you gave your image stream). This is the url you will use in your github action to push your docker image to.
 In the image stream configuration yaml you will need to update the importPolicy tag to "scheduled:true", this part of my yaml looks like this:
 ```yaml
